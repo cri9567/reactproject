@@ -12,7 +12,7 @@ function App() {
   return (
     <>
     <Hello name="kim" age="25"/>
-    <Nav {...navProps}/> /* 객체를 컴포넌트의 props로 한번에 전달 */<br/>
+    <Nav {...navProps}/> {/* 객체를 컴포넌트의 props로 한번에 전달 */}
     <Button text="메뉴1" color="red" />
     <Button text="메뉴2" />
     <Button2 color="green">
