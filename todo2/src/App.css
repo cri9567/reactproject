@@ -1,0 +1,107 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f5fa;
+    font-family: "Arial", sans-serif;
+    color: #333;
+}
+
+.App {
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+h1 {
+    text-align: center;
+    color: #26365d;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #26365d;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* 상단 메뉴 */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #52627f;
+    background-color: #f0f3fa;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background-color: #4169e1;
+    color: white;
+}
+
+/* 입력창 */
+input,
+select {
+    padding: 12px;
+    border: 1px solid #dce1eb;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #4169e1;
+}
+
+/* 버튼 */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4169e1;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #294fc4;
+}
+
+/* 할 일 목록 */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f7f8fc;
+    border-radius: 10px;
+    border: 1px solid #edf0f6;
+}
+
+/* 검색창 */
+input[type="text"] {
+    width: 100%;
+    margin-bottom: 15px;
+}
